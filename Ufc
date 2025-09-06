@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UFC Fight Tickets BD</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <!-- Header -->
+  <header class="bg-black text-white">
+    <div class="max-w-6xl mx-auto flex justify-between items-center px-4 py-4">
+      <div class="text-xl font-bold">🥊 UFC Tickets</div>
+      <nav class="space-x-6 text-sm md:text-base">
+        <a href="#home" class="hover:text-red-500">Home</a>
+        <a href="#events" class="hover:text-red-500">Upcoming Fights</a>
+        <a href="#buy" class="hover:text-red-500">Buy Tickets</a>
+        <a href="#watch" class="hover:text-red-500">Watch Live</a>
+        <a href="#contact" class="hover:text-red-500">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <section id="home" class="bg-green-600 text-white text-center py-16 px-4">
+    <h1 class="text-3xl md:text-5xl font-bold mb-4">🔥 Get Your UFC Tickets Now – Don’t Miss the Action!</h1>
+    <a href="#buy" class="inline-block bg-white text-green-700 font-semibold px-6 py-3 rounded-xl shadow hover:shadow-lg">Buy Tickets Now</a>
+  </section>
+
+  <!-- Upcoming Events -->
+  <section id="events" class="max-w-4xl mx-auto py-14 px-4">
+    <h2 class="text-2xl font-bold mb-6 text-yellow-600">Upcoming Events</h2>
+    <ul class="space-y-4 text-lg">
+      <li class="flex justify-between items-center bg-white shadow p-4 rounded-xl">
+        <span>✔️ UFC 303: McGregor vs Chandler – June 29, 2025</span>
+        <a href="#buy" class="bg-yellow-500 text-white px-4 py-2 rounded-lg">Get Tickets</a>
+      </li>
+      <li class="flex justify-between items-center bg-white shadow p-4 rounded-xl">
+        <span>✔️ UFC Fight Night – July 15, 2025</span>
+        <a href="#buy" class="bg-yellow-500 text-white px-4 py-2 rounded-lg">Buy Now</a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Why Buy From Us -->
+  <section class="bg-blue-50 py-14 px-4">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-2xl font-bold text-blue-700 mb-4">Why Buy From Us?</h2>
+      <ul class="list-disc list-inside text-lg space-y-2">
+        <li>Trusted Affiliate of SeatGeek / TicketNetwork</li>
+        <li>Safe Purchase | Fast Delivery</li>
+        <li>Updated Fight Schedule</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Watch Live -->
+  <section id="watch" class="bg-purple-50 py-14 px-4 text-center">
+    <h2 class="text-2xl font-bold text-purple-700 mb-4">Watch Live</h2>
+    <p class="mb-6 text-lg">Want to watch UFC Live from anywhere? Click below:</p>
+    <a href="#" class="bg-purple-600 text-white px-6 py-3 rounded-xl shadow hover:shadow-lg">Watch Now</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-8">
+    <div class="max-w-4xl mx-auto text-center text-sm">
+      <p>© 2025 UFC Fight Tickets BD | <a href="#" class="hover:underline">Disclaimer</a> | <a href="#contact" class="hover:underline">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>
